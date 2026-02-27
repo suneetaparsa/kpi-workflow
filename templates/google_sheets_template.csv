@@ -1,0 +1,11 @@
+flow_name,flow_id,week_start,week_end,volume,csat,csat_responses,containment,deflection,escalation,resolution_time
+Account Balance Inquiry,account_balance,2026-01-26,2026-02-01,2500,4.5,750,85.2,72.5,8.3,120
+Transfer Money,transfer_money,2026-01-26,2026-02-01,1800,4.2,540,78.5,65.0,12.5,180
+Password Reset,password_reset,2026-01-26,2026-02-01,3200,3.8,960,62.0,55.0,18.0,90
+Bill Payment,bill_payment,2026-01-26,2026-02-01,1500,4.6,450,88.0,80.0,5.5,150
+Card Activation,card_activation,2026-01-26,2026-02-01,900,4.3,270,75.0,68.0,15.0,200
+Account Opening,account_opening,2026-01-26,2026-02-01,650,4.1,195,70.0,58.0,20.0,300
+Loan Application,loan_application,2026-01-26,2026-02-01,420,4.4,126,82.0,45.0,22.0,450
+Support Escalation,support_escalation,2026-01-26,2026-02-01,1100,3.2,330,45.0,35.0,35.0,600
+FAQ General,faq_general,2026-01-26,2026-02-01,4500,4.7,1350,92.0,88.0,3.0,45
+Branch Locator,branch_locator,2026-01-26,2026-02-01,800,4.8,240,95.0,90.0,2.0,30

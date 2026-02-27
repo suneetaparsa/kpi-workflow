@@ -1,0 +1,105 @@
+GOOGLE SLIDES TEMPLATE CONTENT
+==============================
+
+Create a presentation with the following slides:
+
+================================================================================
+SLIDE 1: TITLE SLIDE
+================================================================================
+Title: Weekly Conversational AI KPIs
+Subtitle: Week of January 26 - February 1, 2026
+Footer: Prepared by Analytics Team
+
+================================================================================
+SLIDE 2: EXECUTIVE SUMMARY
+================================================================================
+Title: Executive Summary
+
+Content (use bullet points):
+• Total Conversations: 17,370 (+5.2% WoW)
+• Overall CSAT: 4.35/5.0 (+0.15 WoW)
+• Containment Rate: 78.5% (-2.3pp WoW)
+• Deflection Rate: 68.2% (+1.5pp WoW)
+
+Key Takeaway: Strong week overall with minor containment dip in Password Reset flow
+
+================================================================================
+SLIDE 3: OVERALL METRICS (TABLE)
+================================================================================
+Title: Overall Metrics
+
+Create a table with these values:
+
+| Metric | Current Week | Previous Week | WoW Change | Status |
+|--------|--------------|---------------|------------|--------|
+| CSAT | 4.35 | 4.20 | +0.15 | ✅ Good |
+| Containment | 78.5% | 80.8% | -2.3pp | ⚠️ Watch |
+| Deflection | 68.2% | 66.7% | +1.5pp | ✅ Good |
+| Escalation | 12.8% | 13.6% | -0.8pp | ✅ Good |
+| Volume | 17,370 | 16,510 | +5.2% | ℹ️ Info |
+
+================================================================================
+SLIDE 4: FLOW-LEVEL BREAKDOWN (TABLE)
+================================================================================
+Title: Flow-Level KPIs
+
+Create a table:
+
+| Flow Name | Volume | CSAT | Containment | Deflection | Health |
+|-----------|--------|------|-------------|------------|--------|
+| FAQ General | 4,500 | 4.7 | 92% | 88% | 🟢 |
+| Branch Locator | 800 | 4.8 | 95% | 90% | 🟢 |
+| Bill Payment | 1,500 | 4.6 | 88% | 80% | 🟢 |
+| Account Balance | 2,500 | 4.5 | 85% | 73% | 🟢 |
+| Transfer Money | 1,800 | 4.2 | 79% | 65% | 🟡 |
+| Password Reset | 3,200 | 3.8 | 62% | 55% | 🟠 |
+| Support Escalation | 1,100 | 3.2 | 45% | 35% | 🔴 |
+
+================================================================================
+SLIDE 5: ALERTS & ACTION ITEMS
+================================================================================
+Title: Alerts & Action Items
+
+🚨 CRITICAL ALERTS:
+• Support Escalation CSAT dropped to 3.2 (below 3.5 threshold)
+• Support Escalation Containment at 45% (below 60% threshold)
+
+⚠️ WARNING ALERTS:
+• Password Reset Containment dropped 5pp WoW
+• Account Opening Escalation rate at 20%
+
+📋 ACTION ITEMS:
+1. Investigate Support Escalation conversation quality
+2. Review Password Reset flow changes from last week
+3. Add proactive guidance to Account Opening flow
+
+================================================================================
+SLIDE 6: TRENDS (OPTIONAL - ADD CHART)
+================================================================================
+Title: 4-Week Trend
+
+Create a line chart showing CSAT and Containment over 4 weeks:
+
+Week | CSAT | Containment
+-----|------|------------
+W1   | 4.15 | 79.0%
+W2   | 4.20 | 80.8%
+W3   | 4.25 | 81.2%
+W4   | 4.35 | 78.5%
+
+================================================================================
+SLIDE 7: RECOMMENDATIONS
+================================================================================
+Title: Recommendations
+
+1. 🔧 Immediate: Review Support Escalation agent handoff scripts
+2. 🧪 This Week: A/B test simplified Password Reset flow
+3. 📊 Ongoing: Monitor containment after recent auth changes
+4. 📈 Next Quarter: Invest in FAQ content expansion
+
+================================================================================
+SLIDE 8: APPENDIX (OPTIONAL)
+================================================================================
+Title: Appendix - Full Metrics
+
+Include complete data table with all flows and all metrics.

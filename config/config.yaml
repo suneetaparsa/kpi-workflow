@@ -1,0 +1,73 @@
+# KPI Workflow Configuration
+
+# Data Sources
+data_sources:
+  google_sheets:
+    enabled: true
+    spreadsheet_ids:
+      - "1-rGdMMjRi1BkOHjicWX8eAlU7YhYP5rJZ2IjFoFqqi0"
+    sheet_names:
+      - "Sheet1"
+  gmail:
+    enabled: false
+    labels:
+      - "KPI-Reports"
+      - "Insights"
+    search_query: "subject:Weekly KPI Report newer_than:7d"
+    attachment_types:
+      - ".xlsx"
+      - ".csv"
+  
+  google_docs:
+    enabled: false
+    document_ids:
+      - "your_doc_id_1"
+    folder_id: "your_folder_id"
+  
+  google_slides:
+    enabled: false
+    presentation_ids:
+      - "your_slides_id_1"
+
+# Dashboard Output
+dashboard:
+  output_spreadsheet_id: "1q12VDHp012w-Yac_yzgMjfoGAA6q6rQ6St7RRTRlhWM"
+  sheets:
+    overall_metrics: "Overall Metrics"
+    flow_level_kpis: "Flow-Level KPIs"
+    weekly_trends: "Weekly Trends"
+    alerts_log: "Alerts Log"
+
+# AI Analysis
+ai_analysis:
+  enabled: false
+  model: "gpt-4"
+  max_tokens: 2000
+  temperature: 0.3
+
+# Scheduling
+scheduler:
+  enabled: false
+  day_of_week: "monday"
+  hour: 9
+  minute: 0
+  timezone: "America/Los_Angeles"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/kpi_workflow.log"
+
+# Notification Settings
+notifications:
+  slack:
+    enabled: false
+    channels:
+      critical: "#kpi-alerts-critical"
+      warning: "#kpi-alerts-warning"
+      info: "#kpi-updates"
+  email:
+    enabled: false
+    recipients:
+      - "exec-team@company.com"

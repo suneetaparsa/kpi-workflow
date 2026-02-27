@@ -1,0 +1,96 @@
+# KPI Workflow Configuration - EXAMPLE WITH INSTRUCTIONS
+# ========================================================
+# 
+# HOW TO GET YOUR IDs:
+# 
+# Google Sheets URL: https://docs.google.com/spreadsheets/d/[SPREADSHEET_ID]/edit
+# Google Docs URL:   https://docs.google.com/document/d/[DOCUMENT_ID]/edit  
+# Google Slides URL: https://docs.google.com/presentation/d/[PRESENTATION_ID]/edit
+#
+# Copy the ID portion from your URLs and paste below.
+# ========================================================
+
+# Data Sources
+data_sources:
+  google_sheets:
+    enabled: true
+    # STEP 1: Create a Google Sheet with your KPI data
+    # Use the template: templates/google_sheets_template.csv
+    # Copy the spreadsheet ID from the URL
+    spreadsheet_ids:
+      - "1ABC123xyz_YOUR_SPREADSHEET_ID_HERE"
+      # Add more if you have multiple sheets:
+      # - "1DEF456abc_ANOTHER_SPREADSHEET_ID"
+    sheet_names:
+      - "Flow Metrics"       # Sheet/tab name containing flow-level data
+      # - "Weekly KPIs"      # Add more sheet names as needed
+  
+  gmail:
+    enabled: false  # Set to true if you receive KPI reports via email
+    labels:
+      - "KPI-Reports"
+    search_query: "subject:Weekly KPI Report newer_than:7d"
+    attachment_types:
+      - ".xlsx"
+      - ".csv"
+  
+  google_docs:
+    enabled: false  # Set to true if you have KPI insights in Google Docs
+    # STEP 2: Create a Google Doc with weekly insights
+    # Use the template: templates/google_docs_template.txt
+    document_ids:
+      - "1XYZ789_YOUR_DOCUMENT_ID_HERE"
+    folder_id: ""  # Optional: scan all docs in a folder
+  
+  google_slides:
+    enabled: false  # Set to true if you have KPI presentations
+    # STEP 3: Create a Google Slides presentation
+    # Use the template: templates/google_slides_content.txt
+    presentation_ids:
+      - "1PQR456_YOUR_PRESENTATION_ID_HERE"
+
+# Dashboard Output
+dashboard:
+  # STEP 4: Create an EMPTY Google Sheet for the dashboard output
+  # The system will populate it automatically
+  # This sheet needs EDITOR access (not just Viewer)
+  output_spreadsheet_id: "1OUTPUT_DASHBOARD_SPREADSHEET_ID_HERE"
+  sheets:
+    overall_metrics: "Overall Metrics"
+    flow_level_kpis: "Flow-Level KPIs"
+    weekly_trends: "Weekly Trends"
+    alerts_log: "Alerts Log"
+
+# AI Analysis (requires OpenAI API key in environment)
+ai_analysis:
+  enabled: true   # Set to false if you don't have OpenAI API key
+  model: "gpt-4"
+  max_tokens: 2000
+  temperature: 0.3
+
+# Scheduling
+scheduler:
+  enabled: true
+  day_of_week: "monday"  # When to run: monday, tuesday, etc.
+  hour: 9                # Hour (24-hour format)
+  minute: 0
+  timezone: "America/Los_Angeles"  # Your timezone
+
+# Logging
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/kpi_workflow.log"
+
+# Notification Settings
+notifications:
+  slack:
+    enabled: false  # Set to true and add webhook URL in .env
+    channels:
+      critical: "#kpi-alerts-critical"
+      warning: "#kpi-alerts-warning"
+      info: "#kpi-updates"
+  email:
+    enabled: false
+    recipients:
+      - "your-email@company.com"

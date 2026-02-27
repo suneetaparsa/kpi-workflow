@@ -1,0 +1,42 @@
+# Google API clients
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+gspread>=5.12.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# AI/ML
+openai>=1.0.0
+
+# HTTP and async
+requests>=2.31.0
+aiohttp>=3.9.0
+httpx>=0.25.0
+
+# Scheduling
+schedule>=1.2.0
+APScheduler>=3.10.0
+
+# Configuration
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Validation
+pydantic>=2.5.0
+
+# Logging and monitoring
+structlog>=23.2.0
+
+# Date handling
+python-dateutil>=2.8.0
+
+# Slack
+slack-sdk>=3.23.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0

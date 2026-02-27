@@ -1,0 +1,83 @@
+# Alert Thresholds Configuration
+
+# Overall Metrics Thresholds
+overall:
+  csat:
+    critical_drop_percent: 3.0  # Alert if WoW drop > 3%
+    warning_drop_percent: 2.0   # Warn if WoW drop > 2%
+    minimum_threshold: 4.0      # Alert if CSAT falls below 4.0 (out of 5)
+  
+  containment:
+    critical_drop_percent: 5.0  # Alert if WoW drop > 5%
+    warning_drop_percent: 3.0   # Warn if WoW drop > 3%
+    minimum_threshold: 70.0     # Alert if containment falls below 70%
+  
+  deflection:
+    critical_drop_percent: 5.0  # Alert if WoW drop > 5%
+    warning_drop_percent: 3.0   # Warn if WoW drop > 3%
+    minimum_threshold: 60.0     # Alert if deflection falls below 60%
+  
+  escalation:
+    critical_rise_percent: 5.0  # Alert if WoW rise > 5%
+    warning_rise_percent: 3.0   # Warn if WoW rise > 3%
+    maximum_threshold: 20.0     # Alert if escalation rises above 20%
+
+# Flow-Level Thresholds
+flow_level:
+  csat:
+    critical_drop_percent: 3.0
+    warning_drop_percent: 2.0
+    minimum_threshold: 3.5
+  
+  containment:
+    critical_drop_percent: 5.0
+    warning_drop_percent: 3.0
+    minimum_threshold: 60.0
+  
+  deflection:
+    critical_drop_percent: 5.0
+    warning_drop_percent: 3.0
+    minimum_threshold: 50.0
+  
+  escalation:
+    critical_rise_percent: 5.0
+    warning_rise_percent: 3.0
+    maximum_threshold: 25.0
+
+# Volume Thresholds (for context)
+volume:
+  minimum_conversations: 100  # Minimum conversations to trigger alerts
+  spike_percent: 50.0         # Significant volume spike threshold
+
+# Alert Severity Levels
+severity_levels:
+  critical:
+    priority: 1
+    color: "#FF0000"
+    requires_immediate_action: true
+  warning:
+    priority: 2
+    color: "#FFA500"
+    requires_immediate_action: false
+  info:
+    priority: 3
+    color: "#0000FF"
+    requires_immediate_action: false
+
+# Alert Routing Rules
+routing:
+  critical:
+    slack_channel: "#kpi-alerts-critical"
+    mention_users:
+      - "@channel"
+  warning:
+    slack_channel: "#kpi-alerts-warning"
+    mention_users: []
+  info:
+    slack_channel: "#kpi-updates"
+    mention_users: []
+
+# Alert Suppression
+suppression:
+  duplicate_window_hours: 24  # Don't repeat same alert within 24 hours
+  max_alerts_per_run: 10      # Maximum alerts per execution

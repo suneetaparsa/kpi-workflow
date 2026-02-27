@@ -1,0 +1,72 @@
+Weekly Conversational AI KPI Report
+=====================================
+Week: January 26 - February 1, 2026
+Report Generated: February 1, 2026
+
+EXECUTIVE SUMMARY
+-----------------
+This week saw steady performance across most conversational AI flows, with FAQ General 
+continuing to lead in customer satisfaction. Areas requiring attention include the 
+Support Escalation and Password Reset flows.
+
+OVERALL METRICS
+---------------
+Total Conversations: 17,370
+Overall CSAT: 4.35/5.0
+Containment Rate: 78.5%
+Deflection Rate: 68.2%
+Escalation Rate: 12.8%
+Average Resolution Time: 185 seconds
+
+WEEK-OVER-WEEK CHANGES
+----------------------
+CSAT: +0.15 (↑ 3.6%)
+Containment: -2.3pp (↓)
+Deflection: +1.5pp (↑)
+Escalation: -0.8pp (↓ improving)
+Volume: +5.2% (↑)
+
+TOP PERFORMING FLOWS
+--------------------
+1. Branch Locator - CSAT: 4.8, Containment: 95%
+2. FAQ General - CSAT: 4.7, Containment: 92%
+3. Bill Payment - CSAT: 4.6, Containment: 88%
+
+FLOWS NEEDING ATTENTION
+-----------------------
+1. Support Escalation - CSAT: 3.2 (below threshold), Containment: 45%
+2. Password Reset - CSAT: 3.8, Containment: 62% (dropped 5% WoW)
+3. Account Opening - CSAT: 4.1, Escalation: 20%
+
+KEY INSIGHTS
+------------
+• FAQ General handles 26% of total volume with excellent metrics
+• Support Escalation CSAT dropped significantly - investigate agent handoff quality
+• Password Reset containment decline correlates with new authentication flow
+• Mobile users show 15% lower containment than desktop users
+
+RECOMMENDATIONS
+---------------
+1. Review Support Escalation conversation design for quick wins
+2. A/B test simplified password reset flow
+3. Add proactive guidance in Account Opening flow
+4. Consider adding more FAQ content for common password issues
+
+FLOW-LEVEL BREAKDOWN
+--------------------
+Flow Name               | Volume | CSAT | Containment | Deflection | Escalation
+------------------------|--------|------|-------------|------------|------------
+FAQ General             | 4,500  | 4.7  | 92.0%       | 88.0%      | 3.0%
+Password Reset          | 3,200  | 3.8  | 62.0%       | 55.0%      | 18.0%
+Account Balance Inquiry | 2,500  | 4.5  | 85.2%       | 72.5%      | 8.3%
+Transfer Money          | 1,800  | 4.2  | 78.5%       | 65.0%      | 12.5%
+Bill Payment            | 1,500  | 4.6  | 88.0%       | 80.0%      | 5.5%
+Support Escalation      | 1,100  | 3.2  | 45.0%       | 35.0%      | 35.0%
+Card Activation         | 900    | 4.3  | 75.0%       | 68.0%      | 15.0%
+Branch Locator          | 800    | 4.8  | 95.0%       | 90.0%      | 2.0%
+Account Opening         | 650    | 4.1  | 70.0%       | 58.0%      | 20.0%
+Loan Application        | 420    | 4.4  | 82.0%       | 45.0%      | 22.0%
+
+---
+Report prepared by: Analytics Team
+Next review: February 8, 2026
